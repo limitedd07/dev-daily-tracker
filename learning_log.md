@@ -2063,3 +2063,10 @@ Monotonic structures maintain sorted order while processing sequences.
 Transfer learning reuses pre-trained models for new tasks with less data.
 
 🔗 Reference: https://ruder.io/transfer-learning/
+
+## 2026-11-28 — [DSA] Sliding Window Technique
+**Difficulty:** Intermediate
+
+The sliding window pattern uses two pointers to maintain a dynamic window, expanding and contracting to find optimal subarrays for problems like longest substring or maximum sum.
+
+🔗 Reference: https://leetcode.com/problems/longest-substring-without-repeating-characters/

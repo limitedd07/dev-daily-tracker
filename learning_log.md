@@ -2070,3 +2070,10 @@ Transfer learning reuses pre-trained models for new tasks with less data.
 The sliding window pattern uses two pointers to maintain a dynamic window, expanding and contracting to find optimal subarrays for problems like longest substring or maximum sum.
 
 🔗 Reference: https://leetcode.com/problems/longest-substring-without-repeating-characters/
+
+## 2026-11-29 — [AI] Vector Databases
+**Difficulty:** Intermediate
+
+Vector databases like Pinecone and Weaviate enable semantic search by storing embeddings and performing fast approximate nearest neighbor searches using indexes like HNSW.
+
+🔗 Reference: https://www.pinecone.io/learn/vector-database/

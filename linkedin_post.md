@@ -1,7 +1,7 @@
 🚀 Daily Learning Update
 
-Today I explored **Sliding Window Technique** (DSA).
+Today I explored **Vector Databases** (AI).
 
-The sliding window pattern uses two pointers to maintain a dynamic window, expanding and contracting to find optimal subarrays for problems like longest substring or maximum sum.
+Vector databases like Pinecone and Weaviate enable semantic search by storing embeddings and performing fast approximate nearest neighbor searches using indexes like HNSW.
 
 #LearningInPublic #AI #DSA #SystemDesign #SoftwareEngineering

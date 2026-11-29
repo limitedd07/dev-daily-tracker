@@ -1245,3 +1245,32 @@ Each week includes:
 - [ ] What should I focus on next week?
 
 ---
+
+## Week of 2026-11-29
+- [ ] Review learning log for this week
+- [ ] Identify key takeaways
+- [ ] Plan next week's focus
+
+## Week of 2026-11-23
+
+**Total Learning Entries:** 6
+
+**Domain Breakdown:**
+- AI: 4 entries
+- DSA: 2 entries
+
+**Topics Covered:**
+- [AI] Neural Architecture Search (NAS)
+- [AI] GANs (Generative Adversarial Networks)
+- [DSA] Monotonic Stack/Queue
+- [AI] Transfer Learning in NLP
+- [DSA] Sliding Window Technique
+- [AI] Vector Databases
+
+**Weekly Reflection:**
+- [ ] What was the most valuable learning this week?
+- [ ] Which topic do I want to explore deeper?
+- [ ] What connections did I make between topics?
+- [ ] What should I focus on next week?
+
+---

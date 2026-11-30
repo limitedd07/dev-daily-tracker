@@ -1,7 +1,7 @@
 🚀 Daily Learning Update
 
-Today I explored **Vector Databases** (AI).
+Today I explored **Transfer Learning in NLP** (AI).
 
-Vector databases like Pinecone and Weaviate enable semantic search by storing embeddings and performing fast approximate nearest neighbor searches using indexes like HNSW.
+Transfer learning reuses pre-trained models for new tasks with less data.
 
 #LearningInPublic #AI #DSA #SystemDesign #SoftwareEngineering

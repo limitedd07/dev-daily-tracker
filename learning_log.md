@@ -2084,3 +2084,10 @@ Vector databases like Pinecone and Weaviate enable semantic search by storing em
 Transfer learning reuses pre-trained models for new tasks with less data.
 
 🔗 Reference: https://ruder.io/transfer-learning/
+
+## 2026-12-02 — [AI] Transfer Learning in NLP
+**Difficulty:** Intermediate
+
+Transfer learning reuses pre-trained models for new tasks with less data.
+
+🔗 Reference: https://ruder.io/transfer-learning/

@@ -2091,3 +2091,10 @@ Transfer learning reuses pre-trained models for new tasks with less data.
 Transfer learning reuses pre-trained models for new tasks with less data.
 
 🔗 Reference: https://ruder.io/transfer-learning/
+
+## 2026-12-03 — [AI] Transformer Architecture
+**Difficulty:** Advanced
+
+Transformers use self-attention mechanisms to process sequences in parallel.
+
+🔗 Reference: https://arxiv.org/abs/1706.03762

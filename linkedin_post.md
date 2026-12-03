@@ -1,7 +1,7 @@
 🚀 Daily Learning Update
 
-Today I explored **Transfer Learning in NLP** (AI).
+Today I explored **Transformer Architecture** (AI).
 
-Transfer learning reuses pre-trained models for new tasks with less data.
+Transformers use self-attention mechanisms to process sequences in parallel.
 
 #LearningInPublic #AI #DSA #SystemDesign #SoftwareEngineering

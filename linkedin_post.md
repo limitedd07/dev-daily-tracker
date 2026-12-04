@@ -1,7 +1,7 @@
 🚀 Daily Learning Update
 
-Today I explored **Transformer Architecture** (AI).
+Today I explored **Rate Limiting** (System Design).
 
-Transformers use self-attention mechanisms to process sequences in parallel.
+Rate limiting controls request rates to prevent abuse and overload.
 
 #LearningInPublic #AI #DSA #SystemDesign #SoftwareEngineering

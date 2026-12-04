@@ -2098,3 +2098,10 @@ Transfer learning reuses pre-trained models for new tasks with less data.
 Transformers use self-attention mechanisms to process sequences in parallel.
 
 🔗 Reference: https://arxiv.org/abs/1706.03762
+
+## 2026-12-04 — [System Design] Rate Limiting
+**Difficulty:** Intermediate
+
+Rate limiting controls request rates to prevent abuse and overload.
+
+🔗 Reference: https://www.cloudflare.com/learning/bots/what-is-rate-limiting/

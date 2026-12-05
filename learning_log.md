@@ -2105,3 +2105,10 @@ Transformers use self-attention mechanisms to process sequences in parallel.
 Rate limiting controls request rates to prevent abuse and overload.
 
 🔗 Reference: https://www.cloudflare.com/learning/bots/what-is-rate-limiting/
+
+## 2026-12-05 — [AI] Contrastive Learning
+**Difficulty:** Intermediate
+
+Contrastive learning methods like SimCLR learn representations by pulling similar samples closer and pushing dissimilar ones apart in embedding space, enabling effective self-supervised learning.
+
+🔗 Reference: https://arxiv.org/abs/2002.05709

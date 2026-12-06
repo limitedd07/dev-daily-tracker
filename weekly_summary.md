@@ -1274,3 +1274,31 @@ Each week includes:
 - [ ] What should I focus on next week?
 
 ---
+
+## Week of 2026-12-06
+- [ ] Review learning log for this week
+- [ ] Identify key takeaways
+- [ ] Plan next week's focus
+
+## Week of 2026-11-30
+
+**Total Learning Entries:** 5
+
+**Domain Breakdown:**
+- AI: 3 entries
+- System Design: 2 entries
+
+**Topics Covered:**
+- [AI] Transfer Learning in NLP
+- [AI] Transformer Architecture
+- [System Design] Rate Limiting
+- [AI] Contrastive Learning
+- [System Design] Circuit Breaker Pattern
+
+**Weekly Reflection:**
+- [ ] What was the most valuable learning this week?
+- [ ] Which topic do I want to explore deeper?
+- [ ] What connections did I make between topics?
+- [ ] What should I focus on next week?
+
+---

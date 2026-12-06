@@ -1,7 +1,7 @@
 🚀 Daily Learning Update
 
-Today I explored **Contrastive Learning** (AI).
+Today I explored **Circuit Breaker Pattern** (System Design).
 
-Contrastive learning methods like SimCLR learn representations by pulling similar samples closer and pushing dissimilar ones apart in embedding space, enabling effective self-supervised learning.
+Circuit breakers monitor failure rates, opening to fail fast and closing after recovery periods, preventing resource exhaustion during downstream service failures.
 
 #LearningInPublic #AI #DSA #SystemDesign #SoftwareEngineering

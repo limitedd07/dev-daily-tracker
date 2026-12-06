@@ -2112,3 +2112,10 @@ Rate limiting controls request rates to prevent abuse and overload.
 Contrastive learning methods like SimCLR learn representations by pulling similar samples closer and pushing dissimilar ones apart in embedding space, enabling effective self-supervised learning.
 
 🔗 Reference: https://arxiv.org/abs/2002.05709
+
+## 2026-12-06 — [System Design] Circuit Breaker Pattern
+**Difficulty:** Advanced
+
+Circuit breakers monitor failure rates, opening to fail fast and closing after recovery periods, preventing resource exhaustion during downstream service failures.
+
+🔗 Reference: https://martinfowler.com/bliki/CircuitBreaker.html

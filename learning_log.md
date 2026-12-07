@@ -2119,3 +2119,10 @@ Contrastive learning methods like SimCLR learn representations by pulling simila
 Circuit breakers monitor failure rates, opening to fail fast and closing after recovery periods, preventing resource exhaustion during downstream service failures.
 
 🔗 Reference: https://martinfowler.com/bliki/CircuitBreaker.html
+
+## 2026-12-07 — [AI] Large Language Models (LLMs)
+**Difficulty:** Advanced
+
+LLMs are massive models trained on vast text corpora for language understanding.
+
+🔗 Reference: https://openai.com/research/gpt-4

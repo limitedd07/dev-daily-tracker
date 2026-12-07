@@ -1,7 +1,7 @@
 🚀 Daily Learning Update
 
-Today I explored **Circuit Breaker Pattern** (System Design).
+Today I explored **Large Language Models (LLMs)** (AI).
 
-Circuit breakers monitor failure rates, opening to fail fast and closing after recovery periods, preventing resource exhaustion during downstream service failures.
+LLMs are massive models trained on vast text corpora for language understanding.
 
 #LearningInPublic #AI #DSA #SystemDesign #SoftwareEngineering

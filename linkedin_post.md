@@ -1,7 +1,7 @@
 🚀 Daily Learning Update
 
-Today I explored **Large Language Models (LLMs)** (AI).
+Today I explored **CAP Theorem** (System Design).
 
-LLMs are massive models trained on vast text corpora for language understanding.
+CAP theorem states distributed systems can't guarantee all three: Consistency, Availability, Partition tolerance.
 
 #LearningInPublic #AI #DSA #SystemDesign #SoftwareEngineering

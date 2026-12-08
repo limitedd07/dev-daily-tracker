@@ -2126,3 +2126,10 @@ Circuit breakers monitor failure rates, opening to fail fast and closing after r
 LLMs are massive models trained on vast text corpora for language understanding.
 
 🔗 Reference: https://openai.com/research/gpt-4
+
+## 2026-12-08 — [System Design] CAP Theorem
+**Difficulty:** Advanced
+
+CAP theorem states distributed systems can't guarantee all three: Consistency, Availability, Partition tolerance.
+
+🔗 Reference: https://www.ibm.com/topics/cap-theorem

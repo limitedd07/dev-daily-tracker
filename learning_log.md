@@ -2133,3 +2133,10 @@ LLMs are massive models trained on vast text corpora for language understanding.
 CAP theorem states distributed systems can't guarantee all three: Consistency, Availability, Partition tolerance.
 
 🔗 Reference: https://www.ibm.com/topics/cap-theorem
+
+## 2026-12-09 — [DSA] Dijkstra's Algorithm
+**Difficulty:** Advanced
+
+Dijkstra finds shortest paths in weighted graphs with non-negative edges.
+
+🔗 Reference: https://leetcode.com/problems/network-delay-time/

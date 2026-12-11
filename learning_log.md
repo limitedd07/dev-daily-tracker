@@ -2140,3 +2140,10 @@ CAP theorem states distributed systems can't guarantee all three: Consistency, A
 Dijkstra finds shortest paths in weighted graphs with non-negative edges.
 
 🔗 Reference: https://leetcode.com/problems/network-delay-time/
+
+## 2026-12-11 — [DSA] Dynamic Programming Patterns
+**Difficulty:** Advanced
+
+DP breaks problems into overlapping subproblems with optimal substructure.
+
+🔗 Reference: https://leetcode.com/discuss/general-discussion/458695/dynamic-programming-patterns

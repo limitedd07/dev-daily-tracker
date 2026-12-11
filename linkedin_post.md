@@ -1,7 +1,7 @@
 🚀 Daily Learning Update
 
-Today I explored **Dijkstra's Algorithm** (DSA).
+Today I explored **Dynamic Programming Patterns** (DSA).
 
-Dijkstra finds shortest paths in weighted graphs with non-negative edges.
+DP breaks problems into overlapping subproblems with optimal substructure.
 
 #LearningInPublic #AI #DSA #SystemDesign #SoftwareEngineering

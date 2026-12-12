@@ -2147,3 +2147,10 @@ Dijkstra finds shortest paths in weighted graphs with non-negative edges.
 DP breaks problems into overlapping subproblems with optimal substructure.
 
 🔗 Reference: https://leetcode.com/discuss/general-discussion/458695/dynamic-programming-patterns
+
+## 2026-12-12 — [DSA] Trie Data Structure
+**Difficulty:** Intermediate
+
+Tries (prefix trees) enable O(L) insert/search for strings of length L, supporting autocomplete, spell-checking, and IP routing through character-based branching.
+
+🔗 Reference: https://leetcode.com/problems/implement-trie-prefix-tree/

@@ -1302,3 +1302,31 @@ Each week includes:
 - [ ] What should I focus on next week?
 
 ---
+
+## Week of 2026-12-13
+- [ ] Review learning log for this week
+- [ ] Identify key takeaways
+- [ ] Plan next week's focus
+
+## Week of 2026-12-07
+
+**Total Learning Entries:** 5
+
+**Domain Breakdown:**
+- System Design: 1 entries
+- DSA: 4 entries
+
+**Topics Covered:**
+- [System Design] CAP Theorem
+- [DSA] Dijkstra's Algorithm
+- [DSA] Dynamic Programming Patterns
+- [DSA] Trie Data Structure
+- [DSA] Union-Find (Disjoint Set)
+
+**Weekly Reflection:**
+- [ ] What was the most valuable learning this week?
+- [ ] Which topic do I want to explore deeper?
+- [ ] What connections did I make between topics?
+- [ ] What should I focus on next week?
+
+---

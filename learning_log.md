@@ -2161,3 +2161,10 @@ Tries (prefix trees) enable O(L) insert/search for strings of length L, supporti
 Union-Find uses path compression and union by rank to achieve O(α(n)) amortized time for union/find operations, essential for Kruskal's MST and cycle detection.
 
 🔗 Reference: https://leetcode.com/problems/redundant-connection/
+
+## 2026-12-14 — [AI] Reinforcement Learning Basics
+**Difficulty:** Intermediate
+
+RL trains agents through trial and error using rewards and penalties.
+
+🔗 Reference: https://spinningup.openai.com/en/latest/

@@ -2168,3 +2168,10 @@ Union-Find uses path compression and union by rank to achieve O(α(n)) amortized
 RL trains agents through trial and error using rewards and penalties.
 
 🔗 Reference: https://spinningup.openai.com/en/latest/
+
+## 2026-12-15 — [DSA] Sliding Window Technique
+**Difficulty:** Intermediate
+
+Sliding window maintains a subarray/substring while traversing sequences.
+
+🔗 Reference: https://leetcode.com/problems/longest-substring-without-repeating-characters/

@@ -1,7 +1,7 @@
 🚀 Daily Learning Update
 
-Today I explored **Reinforcement Learning Basics** (AI).
+Today I explored **Sliding Window Technique** (DSA).
 
-RL trains agents through trial and error using rewards and penalties.
+Sliding window maintains a subarray/substring while traversing sequences.
 
 #LearningInPublic #AI #DSA #SystemDesign #SoftwareEngineering

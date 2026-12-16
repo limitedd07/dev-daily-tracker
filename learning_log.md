@@ -2175,3 +2175,10 @@ RL trains agents through trial and error using rewards and penalties.
 Sliding window maintains a subarray/substring while traversing sequences.
 
 🔗 Reference: https://leetcode.com/problems/longest-substring-without-repeating-characters/
+
+## 2026-12-16 — [AI] Fine-tuning vs Prompt Engineering
+**Difficulty:** Beginner
+
+Fine-tuning adapts models through training; prompting guides through instructions.
+
+🔗 Reference: https://platform.openai.com/docs/guides/fine-tuning

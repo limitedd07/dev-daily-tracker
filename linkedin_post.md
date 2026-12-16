@@ -1,7 +1,7 @@
 🚀 Daily Learning Update
 
-Today I explored **Sliding Window Technique** (DSA).
+Today I explored **Fine-tuning vs Prompt Engineering** (AI).
 
-Sliding window maintains a subarray/substring while traversing sequences.
+Fine-tuning adapts models through training; prompting guides through instructions.
 
 #LearningInPublic #AI #DSA #SystemDesign #SoftwareEngineering

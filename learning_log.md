@@ -2182,3 +2182,10 @@ Sliding window maintains a subarray/substring while traversing sequences.
 Fine-tuning adapts models through training; prompting guides through instructions.
 
 🔗 Reference: https://platform.openai.com/docs/guides/fine-tuning
+
+## 2026-12-17 — [AI] Transfer Learning in NLP
+**Difficulty:** Intermediate
+
+Transfer learning reuses pre-trained models for new tasks with less data.
+
+🔗 Reference: https://ruder.io/transfer-learning/

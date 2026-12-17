@@ -1,7 +1,7 @@
 🚀 Daily Learning Update
 
-Today I explored **Fine-tuning vs Prompt Engineering** (AI).
+Today I explored **Transfer Learning in NLP** (AI).
 
-Fine-tuning adapts models through training; prompting guides through instructions.
+Transfer learning reuses pre-trained models for new tasks with less data.
 
 #LearningInPublic #AI #DSA #SystemDesign #SoftwareEngineering

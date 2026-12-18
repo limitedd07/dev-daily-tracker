@@ -1,7 +1,7 @@
 🚀 Daily Learning Update
 
-Today I explored **Transfer Learning in NLP** (AI).
+Today I explored **Binary Search on Answer** (DSA).
 
-Transfer learning reuses pre-trained models for new tasks with less data.
+Binary Search on Answer applies binary search to the solution space.
 
 #LearningInPublic #AI #DSA #SystemDesign #SoftwareEngineering

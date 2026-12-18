@@ -2189,3 +2189,10 @@ Fine-tuning adapts models through training; prompting guides through instruction
 Transfer learning reuses pre-trained models for new tasks with less data.
 
 🔗 Reference: https://ruder.io/transfer-learning/
+
+## 2026-12-18 — [DSA] Binary Search on Answer
+**Difficulty:** Intermediate
+
+Binary Search on Answer applies binary search to the solution space.
+
+🔗 Reference: https://leetcode.com/problems/koko-eating-bananas/

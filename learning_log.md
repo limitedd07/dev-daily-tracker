@@ -2196,3 +2196,10 @@ Transfer learning reuses pre-trained models for new tasks with less data.
 Binary Search on Answer applies binary search to the solution space.
 
 🔗 Reference: https://leetcode.com/problems/koko-eating-bananas/
+
+## 2026-12-19 — [System Design] Content Delivery Networks (CDN)
+**Difficulty:** Beginner
+
+CDNs like Cloudflare distribute static assets globally, reducing latency through geographic proximity, offloading origin servers, and providing DDoS protection.
+
+🔗 Reference: https://www.cloudflare.com/learning/cdn/what-is-a-cdn/

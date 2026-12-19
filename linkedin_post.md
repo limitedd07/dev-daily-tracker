@@ -1,7 +1,7 @@
 🚀 Daily Learning Update
 
-Today I explored **Binary Search on Answer** (DSA).
+Today I explored **Content Delivery Networks (CDN)** (System Design).
 
-Binary Search on Answer applies binary search to the solution space.
+CDNs like Cloudflare distribute static assets globally, reducing latency through geographic proximity, offloading origin servers, and providing DDoS protection.
 
 #LearningInPublic #AI #DSA #SystemDesign #SoftwareEngineering

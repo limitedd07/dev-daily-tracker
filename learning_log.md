@@ -2203,3 +2203,10 @@ Binary Search on Answer applies binary search to the solution space.
 CDNs like Cloudflare distribute static assets globally, reducing latency through geographic proximity, offloading origin servers, and providing DDoS protection.
 
 🔗 Reference: https://www.cloudflare.com/learning/cdn/what-is-a-cdn/
+
+## 2026-12-20 — [System Design] Database Sharding
+**Difficulty:** Advanced
+
+Sharding splits data by keys (hash, range, or geography) to scale beyond single-machine limits, requiring careful key selection to avoid hotspots and maintain query efficiency.
+
+🔗 Reference: https://www.mongodb.com/features/database-sharding-explained

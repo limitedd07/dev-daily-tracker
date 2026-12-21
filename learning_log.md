@@ -2210,3 +2210,10 @@ CDNs like Cloudflare distribute static assets globally, reducing latency through
 Sharding splits data by keys (hash, range, or geography) to scale beyond single-machine limits, requiring careful key selection to avoid hotspots and maintain query efficiency.
 
 🔗 Reference: https://www.mongodb.com/features/database-sharding-explained
+
+## 2026-12-21 — [AI] Neural Architecture Search (NAS)
+**Difficulty:** Advanced
+
+NAS automates the design of neural network architectures.
+
+🔗 Reference: https://arxiv.org/abs/1611.01578

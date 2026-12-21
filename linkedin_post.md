@@ -1,7 +1,7 @@
 🚀 Daily Learning Update
 
-Today I explored **Database Sharding** (System Design).
+Today I explored **Neural Architecture Search (NAS)** (AI).
 
-Sharding splits data by keys (hash, range, or geography) to scale beyond single-machine limits, requiring careful key selection to avoid hotspots and maintain query efficiency.
+NAS automates the design of neural network architectures.
 
 #LearningInPublic #AI #DSA #SystemDesign #SoftwareEngineering

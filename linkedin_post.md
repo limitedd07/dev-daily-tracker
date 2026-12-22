@@ -1,7 +1,7 @@
 🚀 Daily Learning Update
 
-Today I explored **Neural Architecture Search (NAS)** (AI).
+Today I explored **Bit Manipulation Tricks** (DSA).
 
-NAS automates the design of neural network architectures.
+Bit manipulation uses bitwise operations for efficient computation.
 
 #LearningInPublic #AI #DSA #SystemDesign #SoftwareEngineering

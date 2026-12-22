@@ -2217,3 +2217,10 @@ Sharding splits data by keys (hash, range, or geography) to scale beyond single-
 NAS automates the design of neural network architectures.
 
 🔗 Reference: https://arxiv.org/abs/1611.01578
+
+## 2026-12-22 — [DSA] Bit Manipulation Tricks
+**Difficulty:** Intermediate
+
+Bit manipulation uses bitwise operations for efficient computation.
+
+🔗 Reference: https://leetcode.com/problems/single-number/

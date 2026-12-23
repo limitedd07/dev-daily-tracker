@@ -1,7 +1,7 @@
 🚀 Daily Learning Update
 
-Today I explored **Bit Manipulation Tricks** (DSA).
+Today I explored **Database Indexing** (System Design).
 
-Bit manipulation uses bitwise operations for efficient computation.
+Indexes accelerate database queries by creating searchable data structures.
 
 #LearningInPublic #AI #DSA #SystemDesign #SoftwareEngineering

@@ -2238,3 +2238,10 @@ Indexes accelerate database queries by creating searchable data structures.
 Vector databases store and query high-dimensional embeddings efficiently.
 
 🔗 Reference: https://www.pinecone.io/learn/vector-database/
+
+## 2026-12-25 — [DSA] Bit Manipulation Tricks
+**Difficulty:** Intermediate
+
+Bit manipulation uses bitwise operations for efficient computation.
+
+🔗 Reference: https://leetcode.com/problems/single-number/

@@ -1,7 +1,7 @@
 🚀 Daily Learning Update
 
-Today I explored **Vector Databases** (AI).
+Today I explored **Bit Manipulation Tricks** (DSA).
 
-Vector databases store and query high-dimensional embeddings efficiently.
+Bit manipulation uses bitwise operations for efficient computation.
 
 #LearningInPublic #AI #DSA #SystemDesign #SoftwareEngineering

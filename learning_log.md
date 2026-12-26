@@ -2245,3 +2245,10 @@ Vector databases store and query high-dimensional embeddings efficiently.
 Bit manipulation uses bitwise operations for efficient computation.
 
 🔗 Reference: https://leetcode.com/problems/single-number/
+
+## 2026-12-26 — [AI] Neural Architecture Search (NAS)
+**Difficulty:** Advanced
+
+NAS uses algorithms (evolutionary, RL-based, or gradient-based) to automatically discover optimal network architectures for specific tasks, often outperforming hand-designed models.
+
+🔗 Reference: https://arxiv.org/abs/1611.01578

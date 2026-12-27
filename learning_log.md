@@ -2252,3 +2252,10 @@ Bit manipulation uses bitwise operations for efficient computation.
 NAS uses algorithms (evolutionary, RL-based, or gradient-based) to automatically discover optimal network architectures for specific tasks, often outperforming hand-designed models.
 
 🔗 Reference: https://arxiv.org/abs/1611.01578
+
+## 2026-12-27 — [System Design] Horizontal vs Vertical Scaling
+**Difficulty:** Beginner
+
+Horizontal scaling (scale-out) adds commodity servers for better fault tolerance and unlimited growth, while vertical scaling (scale-up) has hardware limits but simpler architecture.
+
+🔗 Reference: https://www.section.io/blog/scaling-horizontally-vs-vertically/

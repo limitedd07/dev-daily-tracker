@@ -1360,3 +1360,33 @@ Each week includes:
 - [ ] What should I focus on next week?
 
 ---
+
+## Week of 2026-12-27
+- [ ] Review learning log for this week
+- [ ] Identify key takeaways
+- [ ] Plan next week's focus
+
+## Week of 2026-12-21
+
+**Total Learning Entries:** 6
+
+**Domain Breakdown:**
+- DSA: 2 entries
+- System Design: 2 entries
+- AI: 2 entries
+
+**Topics Covered:**
+- [DSA] Bit Manipulation Tricks
+- [System Design] Database Indexing
+- [AI] Vector Databases
+- [DSA] Bit Manipulation Tricks
+- [AI] Neural Architecture Search (NAS)
+- [System Design] Horizontal vs Vertical Scaling
+
+**Weekly Reflection:**
+- [ ] What was the most valuable learning this week?
+- [ ] Which topic do I want to explore deeper?
+- [ ] What connections did I make between topics?
+- [ ] What should I focus on next week?
+
+---

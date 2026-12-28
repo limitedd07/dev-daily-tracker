@@ -1,7 +1,7 @@
 🚀 Daily Learning Update
 
-Today I explored **Horizontal vs Vertical Scaling** (System Design).
+Today I explored **Two Pointers Technique** (DSA).
 
-Horizontal scaling (scale-out) adds commodity servers for better fault tolerance and unlimited growth, while vertical scaling (scale-up) has hardware limits but simpler architecture.
+Two pointers traverse arrays/strings from different positions simultaneously.
 
 #LearningInPublic #AI #DSA #SystemDesign #SoftwareEngineering

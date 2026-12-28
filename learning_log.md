@@ -2259,3 +2259,10 @@ NAS uses algorithms (evolutionary, RL-based, or gradient-based) to automatically
 Horizontal scaling (scale-out) adds commodity servers for better fault tolerance and unlimited growth, while vertical scaling (scale-up) has hardware limits but simpler architecture.
 
 🔗 Reference: https://www.section.io/blog/scaling-horizontally-vs-vertically/
+
+## 2026-12-28 — [DSA] Two Pointers Technique
+**Difficulty:** Beginner
+
+Two pointers traverse arrays/strings from different positions simultaneously.
+
+🔗 Reference: https://leetcode.com/problems/container-with-most-water/

@@ -1,7 +1,7 @@
 🚀 Daily Learning Update
 
-Today I explored **Two Pointers Technique** (DSA).
+Today I explored **Event-Driven Architecture** (System Design).
 
-Two pointers traverse arrays/strings from different positions simultaneously.
+Event-driven systems communicate through asynchronous event notifications.
 
 #LearningInPublic #AI #DSA #SystemDesign #SoftwareEngineering

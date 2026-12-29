@@ -2266,3 +2266,10 @@ Horizontal scaling (scale-out) adds commodity servers for better fault tolerance
 Two pointers traverse arrays/strings from different positions simultaneously.
 
 🔗 Reference: https://leetcode.com/problems/container-with-most-water/
+
+## 2026-12-29 — [System Design] Event-Driven Architecture
+**Difficulty:** Advanced
+
+Event-driven systems communicate through asynchronous event notifications.
+
+🔗 Reference: https://aws.amazon.com/event-driven-architecture/

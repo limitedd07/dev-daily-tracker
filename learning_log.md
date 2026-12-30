@@ -2273,3 +2273,10 @@ Two pointers traverse arrays/strings from different positions simultaneously.
 Event-driven systems communicate through asynchronous event notifications.
 
 🔗 Reference: https://aws.amazon.com/event-driven-architecture/
+
+## 2026-12-30 — [System Design] Caching Strategies
+**Difficulty:** Intermediate
+
+Caching stores frequently accessed data in fast storage layers.
+
+🔗 Reference: https://redis.io/docs/manual/patterns/caching/

@@ -1,7 +1,7 @@
 🚀 Daily Learning Update
 
-Today I explored **Event-Driven Architecture** (System Design).
+Today I explored **Caching Strategies** (System Design).
 
-Event-driven systems communicate through asynchronous event notifications.
+Caching stores frequently accessed data in fast storage layers.
 
 #LearningInPublic #AI #DSA #SystemDesign #SoftwareEngineering

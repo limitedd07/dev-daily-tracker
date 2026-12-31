@@ -2280,3 +2280,10 @@ Event-driven systems communicate through asynchronous event notifications.
 Caching stores frequently accessed data in fast storage layers.
 
 🔗 Reference: https://redis.io/docs/manual/patterns/caching/
+
+## 2026-12-31 — [DSA] Trie Data Structure
+**Difficulty:** Intermediate
+
+Tries store strings in a tree for efficient prefix-based operations.
+
+🔗 Reference: https://leetcode.com/problems/implement-trie-prefix-tree/

@@ -1,7 +1,7 @@
 🚀 Daily Learning Update
 
-Today I explored **Caching Strategies** (System Design).
+Today I explored **Trie Data Structure** (DSA).
 
-Caching stores frequently accessed data in fast storage layers.
+Tries store strings in a tree for efficient prefix-based operations.
 
 #LearningInPublic #AI #DSA #SystemDesign #SoftwareEngineering

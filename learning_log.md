@@ -2287,3 +2287,10 @@ Caching stores frequently accessed data in fast storage layers.
 Tries store strings in a tree for efficient prefix-based operations.
 
 🔗 Reference: https://leetcode.com/problems/implement-trie-prefix-tree/
+
+## 2027-01-01 — [System Design] Caching Strategies
+**Difficulty:** Intermediate
+
+Caching stores frequently accessed data in fast storage layers.
+
+🔗 Reference: https://redis.io/docs/manual/patterns/caching/

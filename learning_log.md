@@ -2294,3 +2294,10 @@ Tries store strings in a tree for efficient prefix-based operations.
 Caching stores frequently accessed data in fast storage layers.
 
 🔗 Reference: https://redis.io/docs/manual/patterns/caching/
+
+## 2027-01-02 — [AI] Model Quantization
+**Difficulty:** Intermediate
+
+Quantization techniques convert 32-bit floats to 8-bit integers, dramatically reducing memory and compute requirements while maintaining acceptable accuracy for deployment.
+
+🔗 Reference: https://pytorch.org/docs/stable/quantization.html

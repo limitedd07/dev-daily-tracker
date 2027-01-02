@@ -1,7 +1,7 @@
 🚀 Daily Learning Update
 
-Today I explored **Caching Strategies** (System Design).
+Today I explored **Model Quantization** (AI).
 
-Caching stores frequently accessed data in fast storage layers.
+Quantization techniques convert 32-bit floats to 8-bit integers, dramatically reducing memory and compute requirements while maintaining acceptable accuracy for deployment.
 
 #LearningInPublic #AI #DSA #SystemDesign #SoftwareEngineering
